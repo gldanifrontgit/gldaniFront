@@ -97,6 +97,33 @@ export const moduleConfigs = {
         `,
       },
       {
+        time: new Date(2026, 11, 1).getTime(),
+        text: "ს.შ 4 ვებგვერდის ელემენტების გაფორმება სტილების საშუალებით (დამატებითი შეფასება)",
+        date: "01.12.2026",
+        duration: "3 სთ",
+        extra: true,
+        content: `
+          <h3>📝 დავალების არსი (HTML & CSS — ს.შ 4, დამატებითი):</h3>
+          <ol>
+            <li>გახსენით მაკეტი და ააგეთ იგივე გვერდი HTML-ით და ცალკე <code>style.css</code> ფაილით (Bootstrap/Tailwind-ის გარეშე):
+              <a href="./exams/markup/result4_extra/index.html" target="_blank">🔗 მაკეტის ლინკი</a>
+            </li>
+            <li><b>სელექტორები:</b> გამოიყენეთ ტეგის (<code>p</code>, <code>h1-h3</code>, <code>ul</code>, <code>li</code>, <code>span</code>, <code>strong</code>, <code>em</code>, <code>sub</code>, <code>sup</code>), class და ID სელექტორები.</li>
+            <li><b>ფონის თვისებები:</b> hero სექციას მიეცით <code>background-image</code> ორი გრადიენტით (<code>linear-gradient</code> + <code>radial-gradient</code>), <code>background-repeat</code>, <code>background-position</code>, <code>background-attachment</code>.</li>
+            <li><b>ვებფონტი და შრიფტის თვისებები:</b> დააკავშირეთ ვებფონტი (Google Fonts ან <code>@font-face</code>); გამოიყენეთ <code>font-family</code>, <code>font-size</code> (px, em, %), <code>font-style</code>, <code>font-weight</code>.</li>
+            <li><b>ტექსტის თვისებები:</b> <code>color</code>, <code>text-align</code>, <code>text-decoration</code>, <code>text-transform</code>, <code>text-indent</code>.</li>
+            <li><b>ბმულები:</b> ნავიგაციის ბმულები გააფორმეთ <code>a:link</code>, <code>a:visited</code>, <code>a:hover</code>, <code>a:active</code> სელექტორებით.</li>
+            <li><b>ბლოკის ვიზუალიზაცია:</b> ბარათებზე — <code>margin</code>, <code>padding</code>, <code>border</code>, <code>border-radius</code>, <code>box-shadow</code>; ჰედერი <code>flexbox</code>-ით, ბარათები <code>grid</code>-ით.</li>
+            <li><b>2D ტრანსფორმაცია და ანიმაცია:</b> ბარათზე hover-ისას <code>transform</code> (<code>translate</code>, <code>rotate</code>) და <code>transition</code>; ღილაკზე <code>scale</code>; სათაურს მიეცით <code>@keyframes</code> ანიმაცია.</li>
+          </ol>
+          <h3>📁 ჩასაბარებელი:</h3>
+          <p>ნამუშევარი ფოლდერი თქვენი სახელითა და გვარით (<code>index.html</code>, <code>style.css</code>).</p>
+          <p>
+            <a href="https://drive.google.com/drive/folders/160QrNyYl4ZmGcPuQ1wyN5vS3rWkirOVs?usp=drive_link" target="_blank">🔗 ჩასაბარებელი ლინკი (Google Drive)</a>
+          </p>
+        `,
+      },
+      {
         time: new Date(2026, 5, 22).getTime(),
         text: "ს.შ 5,6 ვებგვერდის ინტერფეისის მორგება სხვადასხვა მოწყობილობებზე (დამატებითი შეფასება)",
         date: "22.06.2026",

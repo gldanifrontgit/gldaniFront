@@ -1,0 +1,198 @@
+/* ===== ზოგადი სტილები ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans Georgian", Arial, sans-serif; /* ვებფონტი */
+  font-size: 100%;
+  background-color: #f7f1ea;
+  color: #3b2a20;
+  line-height: 1.6;
+}
+
+/* ===== HEADER + ბმულები ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background-color: #3b2a20;
+}
+
+.logo {
+  font-size: 1.6em;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #d9a066;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav a:link    { color: #fff;    text-decoration: none; }
+.nav a:visited { color: #e8d5c0; }
+.nav a:hover   { color: #d9a066; text-decoration: underline; }
+.nav a:active  { color: #ff7043; }
+
+/* ===== HERO — ფონის თვისებები ===== */
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+  color: #fff;
+  /* multiple background: radial + linear gradient */
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(217, 160, 102, 0.6), transparent 40%),
+    linear-gradient(135deg, #6f4e37, #3b2a20);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.hero h1 {
+  font-size: 2.8em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: fadeDown 1s ease-out;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 16px 0 32px;
+}
+
+.hero em {
+  font-style: italic;
+  color: #f3c999;
+}
+
+/* ღილაკი — transition + transform */
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #d9a066;
+  color: #3b2a20;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #fff;
+  transform: scale(1.1);
+}
+
+/* ===== MENU — ბლოკის ვიზუალიზაცია ===== */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+h2 {
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6f4e37;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.card {
+  padding: 30px 20px;
+  text-align: center;
+  background-color: #fff;
+  border: 2px solid #e8d5c0;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(59, 42, 32, 0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* 2D ტრანსფორმაცია */
+.card:hover {
+  transform: translateY(-10px) rotate(-2deg);
+  box-shadow: 0 12px 24px rgba(59, 42, 32, 0.25);
+}
+
+.card__icon {
+  font-size: 2.5em;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.price {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 16px;
+  background-color: #6f4e37;
+  color: #fff;
+  border-radius: 12px;
+}
+
+/* ===== ABOUT — ტექსტის თვისებები ===== */
+.about {
+  padding: 30px;
+  background-color: #fff;
+  border-left: 6px solid #d9a066;
+  border-radius: 8px;
+}
+
+.about p {
+  text-indent: 30px;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+.about ul {
+  padding-left: 40px;
+}
+
+.about li {
+  list-style: square;
+  color: #6f4e37;
+}
+
+sub, sup {
+  color: #d9a066;
+  font-weight: 700;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #3b2a20;
+  color: #e8d5c0;
+}
+
+.footer a:link,
+.footer a:visited { color: #d9a066; }
+.footer a:hover   { text-decoration: none; }
+
+/* ===== ანიმაცია ===== */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoffeeLab — ყავის სახლი</title>
+  <!-- ვებფონტი -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER (ბმულები) ===== -->
+  <header class="header">
+    <a href="#" class="logo">Coffee<span>Lab</span></a>
+    <nav class="nav">
+      <a href="#">მთავარი</a>
+      <a href="#menu">მენიუ</a>
+      <a href="#about">ჩვენ შესახებ</a>
+      <a href="#footer">კონტაქტი</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO (ფონის თვისებები, ანიმაცია) ===== -->
+  <section class="hero">
+    <h1>ყავის სახლი თბილისში</h1>
+    <p>ახლად მოხალული ყავა <strong>ყოველ დილით</strong> — <em>გემრიელი და არომატული</em></p>
+    <a href="#menu" class="btn">მენიუს ნახვა</a>
+  </section>
+
+  <main class="container">
+
+    <!-- ===== MENU (ბლოკის ვიზუალიზაცია, 2D ტრანსფორმაცია) ===== -->
+    <h2 id="menu">ჩვენი მენიუ</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="card__icon">☕</span>
+        <h3>ესპრესო</h3>
+        <p>მკვრივი და ძლიერი ყავა.</p>
+        <span class="price">5 ₾</span>
+      </div>
+      <div class="card">
+        <span class="card__icon">🥛</span>
+        <h3>კაპუჩინო</h3>
+        <p>ესპრესო რძის ქაფით.</p>
+        <span class="price">7 ₾</span>
+      </div>
+      <div class="card">
+        <span class="card__icon">🍫</span>
+        <h3>მოკა</h3>
+        <p>ყავა შოკოლადით.</p>
+        <span class="price">8 ₾</span>
+      </div>
+    </div>
+
+    <!-- ===== ABOUT (ტექსტის თვისებები, სია) ===== -->
+    <h2 id="about">ჩვენ შესახებ</h2>
+    <div class="about">
+      <p>ყავას ვამზადებთ სუფთა H<sub>2</sub>O-ით, 92<sup>°</sup>C ტემპერატურაზე. ჩვენი მიზანია, ყოველი სტუმარი კმაყოფილი დარჩეს.</p>
+      <ul>
+        <li>ვმუშაობთ ყოველდღე 08:00 – 22:00</li>
+        <li>უფასო Wi-Fi</li>
+        <li>ყავა თან წასაღებად</li>
+      </ul>
+    </div>
+
+  </main>
+
+  <footer class="footer" id="footer">
+    <p>© 2026 CoffeeLab · <a href="#">info@coffeelab.ge</a></p>
+  </footer>
+
+</body>
+</html>
